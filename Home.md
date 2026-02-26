@@ -16,4 +16,5 @@ An `Event` is a single line (inside any `.cldr` file under `$CALENDAR_DIRECTORY`
 
 You can replace `<day> <month> <year>` with a `Rule`.
 A `Rule` checks that an `Event` is valid within a `query`
-These are all the types of `Rules`:
+
+Check all the types of `Rule`s [here](https://github.com/Xaxurro/ccalendar/wiki/Rules)
