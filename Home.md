@@ -1,9 +1,9 @@
 # Welcome to `ccalendar`!
 
 # Important files:
-`$CALENDAR_DIRECTORY` -> Main directory where `ccalendar` will search for `.cldr` files
-`$CALENDAR_DIRECTORY/colors` -> File where colors are defined (Not Implemented Yet)
-`$CALENDAR_DIRECTORY/tags` -> File where tag groups are defined (Not Implemented Yet)
+- `$CALENDAR_DIRECTORY` -> Main directory where `ccalendar` will search for `.cldr` files
+- `$CALENDAR_DIRECTORY/colors` -> File where colors are defined (Not Implemented Yet)
+- `$CALENDAR_DIRECTORY/tags` -> File where tag groups are defined (Not Implemented Yet)
 
 # How to use
 1. Make any `.cldr` files under `$CALENDAR_DIRECTORY`, comments are defined by start the line with `//`
