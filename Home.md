@@ -11,7 +11,7 @@
 3. Run `ccalendar`
 
 # How do i define an Event?
-An `Event` is a single line that follows this format:
+An `Event` is a single line (inside `.cldr` file under `$CALENDAR_DIRECTORY`) that follows this format:
 `<day> <month> <year> [tags] description`
 
 You can replace `<day> <month> <year>` with a `Rule`.
